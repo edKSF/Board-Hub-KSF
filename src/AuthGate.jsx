@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 
-const PASSWORD = "ksf2026!";
+const PASSWORD = "KSF2026!";
 
 export default function AuthGate({ children }) {
   const [authorized, setAuthorized] = useState(false);
